@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+// anglesite:imports — integration component imports are injected here on setup
+---
+
+<BaseLayout
+  title="Welcome to my Cyber Home"
+  description="The example website"
+>
+  <main>
+    <section class="hero">
+      <img src="/hero.png" alt="Welcome to my Cyber Home" class="hero-image" />
+      <h1>Welcome to my Cyber Home</h1>
+      <p>The example website</p>
+      <p><a href="/blog/">Read the blog</a></p>
+      <!-- anglesite:hero-cta -->
+    </section>
+  </main>
+</BaseLayout>
