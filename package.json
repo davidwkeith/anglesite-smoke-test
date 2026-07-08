@@ -10,7 +10,7 @@
     "check": "npx tsx scripts/pre-deploy-check.ts"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "astro": "^7.0.6"
   },
   "devDependencies": {
     "tsx": "^4.0.0"
